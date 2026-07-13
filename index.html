@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Store</title>
+  <link rel="stylesheet" href="store.css">
+    <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      border-bottom: 1px solid #eee;
+      position: relative;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .menu-icon {
+      display: block;
+      font-size: 28px;
+      cursor: pointer;
+      z-index: 1001;
+    }
+
+    nav {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 27px;
+      right: 0;
+      width: 18%;
+      background-color: rgba(241, 241, 241, 0.968);
+      padding: 7px 0;
+      border-top: 1px solid #eee;
+      border-radius: 40px;
+      z-index: 1000;
+    }
+
+    nav.active {
+      display: flex;
+    }
+
+    nav a {
+      padding: 10px;
+      text-align: center;
+      text-decoration: none;
+      color: #111;
+      font-weight: 500;
+    }
+
+    @media (min-width: 769px) {
+      .menu-icon {
+        display: block;
+      }
+
+      nav {
+        display: none;
+      }
+
+      nav.active {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+    <header>
+    <div class="logo">Dark Store</div>
+     <div class="menu-icon" id="menu-toggle">☰</div> 
+    <nav id="nav-list">
+      <a href="index.html">Home</a>
+      <a href="store.php">Shop</a>
+      <a href="login.php">Login</a>
+      <a href="loginvendor.php">Login as Vendor</a>
+      <a href="register.php">Create Member Account</a>
+      <a href="checkout.php">Create Vendor Account</a>
+      <div id="theme-toggler" class="fas fa-moon"></div>
+    </nav>
+  </header>
+
+  < <section class="hero">
+    <div >
+      <h1>Discover Your Dream Home<br>Delivered to Your Doorstep</h1>
+      <button id="mybutton">Shop Now</button>
+    </div>
+  </section>
+
+
+
+
+
+<section class="section">
+  <div class="section-header">
+    <h2>Popular Products</h2>
+    <div class="view-all"><button>View All Products</button></div>
+  </div>
+  <div class="products" id="productcontainer"></div>
+</section>
+
+  <script>
+const menuToggle = document.getElementById('menu-toggle');
+const navList = document.getElementById('nav-list');
+
+    menuToggle.addEventListener('click', () => {
+      navList.classList.toggle('active');
+    });
+  </script>
+  <script src="api_products.js"></script>
+</body>
+</html>
+

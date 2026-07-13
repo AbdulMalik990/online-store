@@ -1,0 +1,212 @@
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #fff; color: #111; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      border-bottom: 1px solid #eee;
+      position: relative;
+    }
+    .logo { font-size: 24px; font-weight: 700; }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #111;
+      font-weight: 500;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .hero {
+      background: url('img/fp-ksa-130324-hp-core-ultra-laptop-new-in12-ar.jpg') center/inherit no-repeat;
+      height: 480px;
+
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      position:relative;
+      text-align: center;
+      color: #fff;
+    }
+    .hero::after {
+      content: "";
+      position:absolute;
+      width: 92%;
+      padding-left: -2%;
+      padding-right: -2%;
+      height: 92%;
+      background-color: rgba(114, 105, 105, 0.4);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero button {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 12px 30px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .section {
+      padding: 60px 40px;
+    }
+    .section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: #f9f9f9;
+      padding: 20px;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .view-all {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+    .view-all button {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 200px;
+        display: none;
+      }
+      nav ul.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+    }
+
+
+
+
+    /* log in  start */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #f4f4f4; color: #111; }
+
+    .container {
+      max-width: 480px;
+      margin: 80px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    form input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+     #discription {
+      width: 100%;
+      padding: 60px;
+      margin-bottom: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button[type="submit"] {
+      background: #111;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button[type="submit"]:hover {
+      background: #333;
+    }
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      text-decoration: none;
+      color: #111;
+    }
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    /* log in end  */
+
+
+
+
+
+
+
+
+    #theme-toggler{
+    position: fixed;
+    top:8.5rem; right:2rem;
+    z-index: 998;
+    height: 5rem;
+    width:5rem;
+    line-height: 5rem;
+    text-align: center;
+    font-size: 2rem;
+    background:var(--main-color);
+    color:#fff;
+    cursor: pointer;
+    border-radius: 5rem;
+}
